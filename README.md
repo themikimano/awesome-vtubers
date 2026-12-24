@@ -50,6 +50,7 @@ Tools
 - [Animaze](https://www.animaze.us/)
 - [OBS Studio - Streaming Software](https://obsproject.com/download)
 - [Fugi - Reactive Discord Tool](https://discord-reactive-images.fugi.tech/)
+- [PNGTuber Software - Browser PNGTuber Studio 💲](https://pngtubersoftware.com/)
 ### VTuber-Specific Resources
 #### Graphical Resources
 - [Sozaino](https://sozaino.site)
